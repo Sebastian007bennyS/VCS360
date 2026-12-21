@@ -10,7 +10,7 @@ A native Xbox 360 port of Grand Theft Auto: Vice City Stories through static rec
 
 VCS360 is a project that brings the PS2 version of GTA Vice City Stories to real Xbox 360 hardware through static recompilation.
 
-Development began in November 2026, with the first public beta officially released on December 14, 2026.
+Development began in 2026, with the first public beta officially released on December 14, 2026.
 
 ## Features
 
